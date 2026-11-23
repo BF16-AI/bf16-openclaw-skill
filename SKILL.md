@@ -21,7 +21,7 @@ Use this skill whenever configuring an OpenClaw agent, coding CLI, or self-hoste
 2. **24/7 Subagents, Cron Daemons & High-Volume Loops (`$0.26 in / $0.045 cached / $1.00 out`)**: `deepseek/deepseek-v4.1-flash-uncensored`
 3. **Structured JSON & Browser-Use Vision (`$0.30 in / $0.065 cached / $1.12 out`)**: `zai-org/glm-5.3-flash-uncensored`
 4. **Flagship Refactoring (`$1.35 in / $0.25 cached / $4.20 out`)**: `zai-org/glm-5.3-uncensored`
-5. **2.8T Multimodal Architecture & Deep Audits (`$2.90 in / $0.45 cached / $9.90 out`)**: `moonshotai/kimi-k3.1-pro-uncensored`
+5. **2.8T Multimodal Architecture & Deep Audits (`$1.95 in / $0.28 cached / $6.90 out`)**: `moonshotai/kimi-k3.1-pro-uncensored`
 
 ## Quick OpenClaw Setup
 
