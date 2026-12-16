@@ -17,13 +17,12 @@ Use this skill whenever configuring an OpenClaw agent, coding CLI, or self-hoste
 
 ## Recommended Model Routing (1M Context · USD per 1M Tokens)
 
-1. **Flagship Coding, Parallel Tools & Agent Loops (`$0.24 in / $0.045 cached / $0.90 out`, 131K max out)**: `deepseek/deepseek-v4.1-flash-uncensored` (DeepSeek V4.1 Flash 1214; explicit alias `deepseek/deepseek-v4.1-flash-1214-uncensored`)
-2. **Low-Latency Fast Lane (`$0.28 in / $0.055 cached / $1.12 out`, 131K max out)**: `deepseek/deepseek-v4.1-flash-uncensored-fast`
+1. **Flagship Coding, Parallel Tools & Agent Loops (`$0.24 in / $0.045 cached / $0.90 out`, 131K max out)**: `deepseek/deepseek-v4.1-flash-uncensored` (DeepSeek V4.1 Flash 1214; aliases `deepseek/deepseek-v4.1-flash-1214-uncensored` and legacy `bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw`)
+2. **1214 Fast — ~3× Faster Decode Lane (`$0.28 in / $0.055 cached / $1.12 out`, ~200+ tok/s, 131K max out)**: `deepseek/deepseek-v4.1-flash-uncensored-fast` (same 1214 weights & native parallel tool calling; alias `deepseek/deepseek-v4.1-flash-1214-uncensored-fast`)
 3. **Ultra-Low-Cost Subagents, Cron Daemons & Bulk Triage (`$0.058 in / $0.02 cached / $0.34 out`, 131K max out)**: `qwen/qwen4-35b-a3b-uncensored`
-4. **Dedicated Legacy 1017 EXL3 Bridge (`$0.2548 in / $0.0441 cached / $0.98 out`, 65K max out)**: `bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw`
-5. **Structured JSON & Browser-Use Vision (`$0.30 in / $0.065 cached / $1.12 out`, 131K max out)**: `zai-org/glm-5.3-flash-uncensored`
-6. **Flagship Refactoring & Security Audits (`$1.35 in / $0.25 cached / $4.20 out`, 131K max out)**: `zai-org/glm-5.3-uncensored`
-7. **2.8T Multimodal Architecture & Deep Audits (`$1.95 in / $0.28 cached / $6.90 out`, 131K max out)**: `moonshotai/kimi-k3.1-pro-uncensored`
+4. **Structured JSON & Browser-Use Vision (`$0.30 in / $0.065 cached / $1.12 out`, 131K max out)**: `zai-org/glm-5.3-flash-uncensored`
+5. **Flagship Refactoring & Security Audits (`$1.35 in / $0.25 cached / $4.20 out`, 131K max out)**: `zai-org/glm-5.3-uncensored`
+6. **2.8T Multimodal Architecture & Deep Audits (`$1.95 in / $0.28 cached / $6.90 out`, 131K max out)**: `moonshotai/kimi-k3.1-pro-uncensored`
 
 ## Quick OpenClaw Setup
 
