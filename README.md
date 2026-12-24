@@ -1,6 +1,6 @@
 # bf16.ai Skill for OpenClaw & Coding Agents
 
-Official agent skill (`SKILL.md`) for connecting **OpenClaw**, **Claude Code**, **OpenCode**, **Goose**, and **Codex CLI** to [**bf16.ai**](https://bf16.ai) — 1M-context uncensored frontier models with zero prompt retention (ZDR) and below-official pay-as-you-go pricing.
+Official agent skill (`SKILL.md`) for connecting **OpenClaw**, **Claude Code**, **OpenCode**, **Goose**, and **Codex CLI** to [**bf16.ai**](https://bf16.ai) — 1M-context uncensored frontier models with zero prompt retention (ZDR) and pay-as-you-go pricing. Base uncached rates for DeepSeek V4.1 Flash 1214, 1214 Fast, GLM-5.3, Kimi K3.1 Pro, and Qwen4 are below official standard peak uncached rates (see the [pricing disclosure](https://bf16.ai/pricing#pricing-footnote)).
 
 ## Usage
 
