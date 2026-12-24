@@ -1,6 +1,6 @@
 ---
 name: bf16-uncensored-api
-description: Configure OpenClaw, Claude Code, Codex CLI, OpenCode, Goose, and autonomous agents to use bf16.ai 1M-context uncensored LLM APIs (DeepSeek V4.1 Flash 1214, Qwen4 35B-A3B, GLM-5.3, Kimi K3.1 Pro 2.8T) with strict zero prompt retention and pay-as-you-go pricing.
+description: Configure OpenClaw, Claude Code, Codex CLI, OpenCode, Goose, and autonomous agents to use bf16.ai 1M-context uncensored LLM APIs (DeepSeek V4.1 Flash 1214, Qwen4 35B-A3B, GLM-5.3, GLM-5.4, Kimi K3.1 Pro 2.8T) with strict zero prompt retention and pay-as-you-go pricing.
 homepage: https://bf16.ai/docs/clients/openclaw
 ---
 
@@ -23,6 +23,7 @@ Use this skill whenever configuring an OpenClaw agent, coding CLI, or self-hoste
 4. **Structured JSON & Browser-Use Vision (`$0.30 in / $0.065 cached / $1.12 out`, 131K max out)**: `zai-org/glm-5.3-flash-uncensored`
 5. **Flagship Refactoring & Security Audits (`$1.35 in / $0.25 cached / $4.20 out`, 131K max out)**: `zai-org/glm-5.3-uncensored`
 6. **2.8T Multimodal Architecture & Deep Audits (`$1.95 in / $0.28 cached / $6.90 out`, 131K max out)**: `moonshotai/kimi-k3.1-pro-uncensored`
+7. **GLM-5.4 with Vision (`$2.00 in / $0.28 cached / $4.40 out`, 131K max out)**: `zai-org/glm-5.4-uncensored` (slower output than GLM-5.3; reasoning `low` / `high` / `max`, default `low`, cannot be turned off; images as base64 only)
 
 ## Quick OpenClaw Setup
 
